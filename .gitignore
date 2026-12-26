@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.env*
+# Large recordings stay on the Mac
+/Cloudbreak-Courier.mp4
+/Comparison/
+/Stills/*.zip
